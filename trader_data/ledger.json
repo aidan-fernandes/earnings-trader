@@ -1,0 +1,21 @@
+[
+  {
+    "symbol": "CSIQ",
+    "alpaca_symbol": "CSIQ",
+    "earnings_date": "2026-12-03",
+    "timing": "BMO",
+    "prob": 0.341,
+    "threshold": 0.2,
+    "exit_day": "2026-12-03",
+    "data_flag": "",
+    "status": "open",
+    "entry_day": "2026-12-02",
+    "entry_order_id": "6af962aa-9d79-4233-a39d-66c46248fd6f",
+    "client_order_id": "earn-CSIQ-2026-12-03",
+    "order_size": "$10,000.00",
+    "entry_spy": 740.025,
+    "submitted_at": "2026-12-02 20:40:00.257372",
+    "qty": "1801.8",
+    "entry_price": 5.55
+  }
+]
