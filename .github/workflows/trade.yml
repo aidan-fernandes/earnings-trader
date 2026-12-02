@@ -1,0 +1,74 @@
+name: Earnings paper trader
+
+on:
+  schedule:
+    # 16:07 UTC on weekdays = 8:07 AM PT (winter) / 9:07 AM PT (summer).
+    # Starts early on purpose: it scans, then waits until ~20 min before the
+    # close to trade (works on 1 PM half-days too). GitHub's cron can run late.
+    - cron: "7 16 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = check setup | dry-run = show trades, send nothing | status = positions + hit rate | run-now = trade immediately | run = normal (waits for the close)"
+        type: choice
+        options: [test, dry-run, status, run-now, run]
+        default: test
+
+permissions:
+  contents: write          # lets the job save trader_data/ back to the repo
+
+concurrency:
+  group: earnings-trader   # never two runs at once
+  cancel-in-progress: false
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345   # GitHub's max is 360
+    env:
+      MODE: ${{ inputs.mode || 'run' }}
+      APCA_API_KEY_ID: ${{ secrets.APCA_API_KEY_ID }}
+      APCA_API_SECRET_KEY: ${{ secrets.APCA_API_SECRET_KEY }}
+      ALPHA_VANTAGE_KEY: ${{ secrets.ALPHA_VANTAGE_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      TRADER_DATA_DIR: ${{ github.workspace }}/trader_data
+      EARNINGS_MODEL_PATH: ${{ github.workspace }}/earnings_model.pkl
+      EARNINGS_LIVE_PATH: ${{ github.workspace }}/earnings_live.py
+      PYTHONUNBUFFERED: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"   # match `python --version` on your PC
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Run trader
+        run: |
+          echo "Mode: $MODE"
+          case "$MODE" in
+            run)     python alpaca_trader.py run ;;
+            run-now) python alpaca_trader.py run --now ;;
+            dry-run) python alpaca_trader.py run --dry-run ;;
+            test)    python alpaca_trader.py test ;;
+            status)  python alpaca_trader.py status ;;
+            *)       echo "unknown mode: $MODE"; exit 1 ;;
+          esac
+
+      - name: Save ledger + logs to the repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A trader_data || exit 0
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "trader: $MODE $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
