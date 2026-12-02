@@ -1,0 +1,60 @@
+
+======================================================================
+ DRYRUN  2026-12-02 20:14:18 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $100,000.00  cash $100,000.00
+[DATE] 2026-12-02 (ET)  market OPEN
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4282 NASDAQ symbols
+[DATA] Total universe: 4625 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 95 upcoming earnings events
+[SCAN] 95 events in the next 6d -> 25 enter on 2026-12-02 (10 BMO, 6 AMC, 9 unknown timing)
+
+[SCORING] Scoring 25 upcoming earnings events...
+  Scoring 10/25...
+    → QUIT: ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-03-23 (110d apart)
+    → ICG: ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-02-25 (84d apart)
+  Scoring 20/25...
+    → MNY skipped (market cap $24M < $25M)
+    → SHPH skipped (market cap $19M < $25M)
+    → DTSS skipped (market cap $8M < $25M)
+    → SEGG skipped (market cap $3M < $25M)
+
+[SCAN] Scored 21 | threshold 0.514 | 0 BUY signal(s)
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+  CSIQ    2026-12-03     BMO          0.337             0.38 2026-12-03   False                                                                                 
+   DSC    2026-12-03     BMO          0.321             0.11 2026-12-03   False                                                                                 
+  BZAI    2026-12-03 UNKNOWN          0.308             0.03 2026-12-04   False                                                                                 
+  NTSK    2026-12-02     AMC          0.288            11.15 2026-12-03   False                                                                                 
+   ICG    2026-12-03 UNKNOWN          0.276             0.06 2026-12-04   False  ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-02-25 (84d apart)          
+  DXLG    2026-12-03     BMO          0.251             0.03 2026-12-03   False                                                                                 
+  HUCK    2026-12-03 UNKNOWN          0.203             0.15 2026-12-04   False                                                                                 
+  QUIT    2026-12-03 UNKNOWN          0.169             0.69 2026-12-04   False ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-03-23 (110d apart)          
+  BLBD    2026-12-02     AMC          0.162             2.01 2026-12-03   False                                                                                 
+    LE    2026-12-03     BMO          0.150             0.26 2026-12-03   False                                                                                 
+  HUBG    2026-12-03 UNKNOWN          0.137             1.36 2026-12-04   False                                                                                 
+  DOYU    2026-12-03 UNKNOWN          0.126             0.10 2026-12-04   False                                                                                 
+  AOUT    2026-12-02     AMC          0.101             0.23 2026-12-03   False                                                                                 
+   CRM    2026-12-02     AMC          0.099           160.20 2026-12-03   False                                                                                 
+  FIVE    2026-12-02     AMC          0.091            11.29 2026-12-03   False                                                                                 
+  DSGX    2026-12-02     AMC          0.068             8.17 2026-12-03   False                                                                                 
+    DG    2026-12-03     BMO          0.067            29.19 2026-12-03   False                                                                                 
+   DOO    2026-12-03     BMO          0.066             4.40 2026-12-03   False                                                                                 
+  SAIC    2026-12-03     BMO          0.061             6.33 2026-12-03   False                                                                                 
+    KR    2026-12-03     BMO          0.060            39.42 2026-12-03   False                                                                                 
+   HRL    2026-12-03     BMO          0.049            12.09 2026-12-03   False                                                                                 
+
+[DRY] Exits due:
+[DRY] Entries:
+
+[DRY] 0 sell(s), 0 buy(s) would go out. Nothing was sent.
