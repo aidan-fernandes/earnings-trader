@@ -1,0 +1,5 @@
+trader_data/run.lock
+trader_data/*.tmp
+trader_data/install_task.ps1
+__pycache__/
+*.pyc

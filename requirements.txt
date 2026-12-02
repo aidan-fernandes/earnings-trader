@@ -1,0 +1,9 @@
+# Replace this list with your PC's exact versions (setup step 3).
+# The model .pkl only loads reliably with the same scikit-learn version it was saved with.
+requests
+pandas
+numpy
+scikit-learn
+yfinance
+textblob
+lxml
