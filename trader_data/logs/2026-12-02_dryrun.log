@@ -58,3 +58,100 @@ Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy 
 [DRY] Entries:
 
 [DRY] 0 sell(s), 0 buy(s) would go out. Nothing was sent.
+
+======================================================================
+ DRYRUN  2026-12-02 20:21:38 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $100,000.00  cash $100,000.00
+[DATE] 2026-12-02 (ET)  market OPEN
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4282 NASDAQ symbols
+[DATA] Total universe: 4625 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 95 upcoming earnings events
+[SCAN] 95 events in the next 6d -> 52 enter between 2026-12-02 and 2026-12-04 (25 today)
+
+[SCORING] Scoring 52 upcoming earnings events...
+  Scoring 10/52...
+  Scoring 20/52...
+    → QUIT: ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-03-23 (110d apart)
+    → ICG: ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-02-25 (84d apart)
+  Scoring 30/52...
+    → MNY skipped (market cap $24M < $25M)
+    → SHPH skipped (market cap $19M < $25M)
+    → DTSS skipped (market cap $8M < $25M)
+    → SEGG skipped (market cap $3M < $25M)
+  Scoring 40/52...
+    → TOUR: ⚠ DATE MISMATCH: calendar=2026-12-04, yfinance=2026-12-16 (12d apart)
+    → CELU skipped (market cap $23M < $25M)
+    → SCLX skipped (market cap $12M < $25M)
+    → ENLV skipped (market cap $3M < $25M)
+    → GDEV: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)
+    → LOT: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)
+  Scoring 50/52...
+    → GDC skipped (market cap $3M < $25M)
+    → IPST skipped (market cap $1M < $25M)
+
+[SCAN] Scored 43 | floor 0.200 (model threshold 0.514) | 18 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+  SIDU    2026-12-04 UNKNOWN          0.385             0.13 2026-12-07    True                                                                                 
+  CSIQ    2026-12-03     BMO          0.342             0.38 2026-12-03    True                                                                                 
+  NORD    2026-12-04 UNKNOWN          0.326             0.05 2026-12-07    True                                                                                 
+  BZAI    2026-12-03 UNKNOWN          0.319             0.03 2026-12-04    True                                                                                 
+   LOT    2026-12-07 UNKNOWN          0.309             0.12 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)          
+   DSC    2026-12-03     BMO          0.309             0.11 2026-12-03    True                                                                                 
+  NTSK    2026-12-02     AMC          0.288            11.14 2026-12-03    True                                                                                 
+  JFIN    2026-12-04     BMO          0.286             0.07 2026-12-04    True                                                                                 
+  GDEV    2026-12-07 UNKNOWN          0.284             0.15 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)          
+   ICG    2026-12-03 UNKNOWN          0.276             0.06 2026-12-04    True  ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-02-25 (84d apart)          
+  CBAT    2026-12-07 UNKNOWN          0.265             0.09 2026-12-08    True                                                                                 
+  AREC    2026-12-04 UNKNOWN          0.260             0.16 2026-12-07    True                                                                                 
+  CURR    2026-12-07 UNKNOWN          0.257             0.24 2026-12-08    True                                                                                 
+  AAME    2026-12-04 UNKNOWN          0.252             0.03 2026-12-07    True                                                                                 
+  DXLG    2026-12-03     BMO          0.251             0.03 2026-12-03    True                                                                                 
+    LX    2026-12-03     AMC          0.244             0.09 2026-12-04    True                                                                                 
+  TORO    2026-12-04 UNKNOWN          0.218             0.12 2026-12-07    True                                                                                 
+  HUCK    2026-12-03 UNKNOWN          0.203             0.15 2026-12-04    True                                                                                 
+  TTAN    2026-12-03     AMC          0.180             7.65 2026-12-04   False                                                                                 
+  QUIT    2026-12-03 UNKNOWN          0.172             0.69 2026-12-04   False ⚠ DATE MISMATCH: calendar=2026-12-03, yfinance=2027-03-23 (110d apart)          
+  ZUMZ    2026-12-03     AMC          0.166             0.22 2026-12-04   False                                                                                 
+  BLBD    2026-12-02     AMC          0.162             1.99 2026-12-03   False                                                                                 
+  WLTH    2026-12-03     AMC          0.157             1.62 2026-12-04   False                                                                                 
+    LE    2026-12-03     BMO          0.149             0.26 2026-12-03   False                                                                                 
+  TPCS    2026-12-03     AMC          0.144             0.05 2026-12-04   False                                                                                 
+  DOCU    2026-12-03     AMC          0.138            15.22 2026-12-04   False                                                                                 
+  HUBG    2026-12-03 UNKNOWN          0.136             1.36 2026-12-04   False                                                                                 
+  TOUR    2026-12-04 UNKNOWN          0.131             0.04 2026-12-07   False  ⚠ DATE MISMATCH: calendar=2026-12-04, yfinance=2026-12-16 (12d apart)          
+  DOYU    2026-12-03 UNKNOWN          0.124             0.10 2026-12-04   False                                                                                 
+  AOUT    2026-12-02     AMC          0.101             0.23 2026-12-03   False                                                                                 
+   CRM    2026-12-02     AMC          0.099           161.39 2026-12-03   False                                                                                 
+  SWBI    2026-12-03     AMC          0.095             0.84 2026-12-04   False                                                                                 
+  MOMO    2026-12-07     BMO          0.092             0.59 2026-12-07   False                                                                                 
+  FIVE    2026-12-02     AMC          0.091            11.33 2026-12-03   False                                                                                 
+   COO    2026-12-03     AMC          0.081            11.34 2026-12-04   False                                                                                 
+  VEEV    2026-12-03     AMC          0.072            44.21 2026-12-04   False                                                                                 
+  DSGX    2026-12-02     AMC          0.068             8.19 2026-12-03   False                                                                                 
+    DG    2026-12-03     BMO          0.067            29.16 2026-12-03   False                                                                                 
+   DOO    2026-12-03     BMO          0.066             4.39 2026-12-03   False                                                                                 
+  SAIC    2026-12-03     BMO          0.061             6.27 2026-12-03   False                                                                                 
+    KR    2026-12-03     BMO          0.060            39.50 2026-12-03   False                                                                                 
+  ULTA    2026-12-03     AMC          0.053            28.01 2026-12-04   False                                                                                 
+   HRL    2026-12-03     BMO          0.048            12.12 2026-12-03   False                                                                                 
+[WEEK] 0/2 trades already made this week -> 2 slot(s) left
+  top pick: SIDU   prob 0.385  UNKNOWN 2026-12-04  (reserved, buys 2026-12-03)
+  top pick: CSIQ   prob 0.342  BMO 2026-12-03  (TODAY)
+
+[DRY] Exits due:
+[DRY] Entries:
+  [DRY] would BUY CSIQ   $10,000.00  prob 0.342  BMO 2026-12-03 -> sell 2026-12-03
+
+[DRY] 0 sell(s), 1 buy(s) would go out. Nothing was sent.
