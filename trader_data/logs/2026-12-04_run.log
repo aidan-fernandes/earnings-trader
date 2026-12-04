@@ -62,3 +62,42 @@ Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy 
 [WAIT] Market opens in 4 min
 [WAIT] 390 min to the close, trading at 15:40 ET
 [WAIT] 380 min to the close, trading at 15:40 ET
+
+======================================================================
+ RUN  2026-12-04 23:10:09 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $97,099.09  cash $90,000.00
+[DATE] 2026-12-04 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4280 NASDAQ symbols
+[DATA] Total universe: 4624 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 101 upcoming earnings events
+[SCAN] 101 events in the next 6d -> 7 enter between 2026-12-04 and 2026-12-04 (7 today)
+
+[SCORING] Scoring 7 upcoming earnings events...
+    → LOT: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)
+    → GDEV: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)
+    → GDC skipped (market cap $3M < $25M)
+    → IPST skipped (market cap $1M < $25M)
+
+[SCAN] Scored 5 | floor 0.200 (model threshold 0.514) | 4 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+   LOT    2026-12-07 UNKNOWN          0.332             0.12 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)          
+  CURR    2026-12-07 UNKNOWN          0.321             0.27 2026-12-08    True                                                                                 
+  GDEV    2026-12-07 UNKNOWN          0.266             0.14 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)          
+  CBAT    2026-12-07 UNKNOWN          0.256             0.09 2026-12-08    True                                                                                 
+  MOMO    2026-12-07     BMO          0.093             0.56 2026-12-07   False                                                                                 
+[WEEK] 1/2 trades already made this week -> 1 slot(s) left
+  top pick: CURR   prob 0.321  UNKNOWN 2026-12-07  (TODAY)
+  [SKIP] LOT: date mismatch flag
+[CLOSED] Market isn't open, no orders sent. Due exits go out next session.
