@@ -1,0 +1,64 @@
+
+======================================================================
+ RUN  2026-12-04 08:55:59 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $97,837.83  cash $90,000.00
+[DATE] 2026-12-04 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4282 NASDAQ symbols
+[DATA] Total universe: 4626 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 95 upcoming earnings events
+[SCAN] 95 events in the next 6d -> 7 enter between 2026-12-04 and 2026-12-04 (7 today)
+
+[SCORING] Scoring 7 upcoming earnings events...
+    → GDEV: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)
+    → LOT: ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)
+    → GDC skipped (market cap $3M < $25M)
+    → IPST skipped (market cap $1M < $25M)
+
+[SCAN] Scored 5 | floor 0.200 (model threshold 0.514) | 4 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+   LOT    2026-12-07 UNKNOWN          0.318             0.13 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-04-09 (123d apart)          
+  GDEV    2026-12-07 UNKNOWN          0.294             0.13 2026-12-08    True ⚠ DATE MISMATCH: calendar=2026-12-07, yfinance=2027-03-31 (114d apart)          
+  CURR    2026-12-07 UNKNOWN          0.275             0.25 2026-12-08    True                                                                                 
+  CBAT    2026-12-07 UNKNOWN          0.265             0.09 2026-12-08    True                                                                                 
+  MOMO    2026-12-07     BMO          0.094             0.58 2026-12-07   False                                                                                 
+[WEEK] 1/2 trades already made this week -> 1 slot(s) left
+  top pick: CURR   prob 0.275  UNKNOWN 2026-12-07  (TODAY)
+  [SKIP] LOT: date mismatch flag
+  [SKIP] GDEV: date mismatch flag
+[WAIT] Market opens in 334 min
+[WAIT] Market opens in 319 min
+[WAIT] Market opens in 304 min
+[WAIT] Market opens in 289 min
+[WAIT] Market opens in 274 min
+[WAIT] Market opens in 259 min
+[WAIT] Market opens in 244 min
+[WAIT] Market opens in 229 min
+[WAIT] Market opens in 214 min
+[WAIT] Market opens in 199 min
+[WAIT] Market opens in 184 min
+[WAIT] Market opens in 169 min
+[WAIT] Market opens in 154 min
+[WAIT] Market opens in 139 min
+[WAIT] Market opens in 124 min
+[WAIT] Market opens in 109 min
+[WAIT] Market opens in 94 min
+[WAIT] Market opens in 79 min
+[WAIT] Market opens in 64 min
+[WAIT] Market opens in 49 min
+[WAIT] Market opens in 34 min
+[WAIT] Market opens in 19 min
+[WAIT] Market opens in 4 min
+[WAIT] 390 min to the close, trading at 15:40 ET
+[WAIT] 380 min to the close, trading at 15:40 ET
