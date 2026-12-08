@@ -1,0 +1,142 @@
+
+======================================================================
+ RUN  2026-12-08 04:58:04 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $96,360.35  cash $90,000.00
+[DATE] 2026-12-07 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4282 NASDAQ symbols
+[DATA] Total universe: 4626 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 101 upcoming earnings events
+[SCAN] 101 events in the next 6d -> 97 enter between 2026-12-07 and 2026-12-11 (18 today)
+
+[SCORING] Scoring 97 upcoming earnings events...
+  Scoring 10/97...
+    → ARQQ: ⚠ DATE MISMATCH: calendar=2026-12-08, yfinance=2026-12-17 (9d apart)
+  Scoring 20/97...
+    → MIND skipped (market cap $24M < $25M)
+    → ALZN skipped (market cap $5M < $25M)
+    → FRGT skipped (market cap $1M < $25M)
+  Scoring 30/97...
+    → VRSA: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-01-07 (29d apart)
+    → NWCL: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-04 (85d apart)
+  Scoring 40/97...
+    → CAAS: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-10 (91d apart)
+  Scoring 50/97...
+    → BRLS skipped (market cap $17M < $25M)
+    → OPHI skipped (market cap $13M < $25M)
+    → REBN skipped (market cap $6M < $25M)
+    → ALAR skipped (market cap $6M < $25M)
+    → EOCN skipped (market cap $2M < $25M)
+    → BRTX skipped (market cap $1M < $25M)
+  Scoring 60/97...
+    → QUIT: ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-03-23 (103d apart)
+  Scoring 70/97...
+    → ICG: ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-02-25 (77d apart)
+  Scoring 80/97...
+    → LIVE skipped (market cap $20M < $25M)
+    → BZAI skipped (market cap $19M < $25M)
+    → BCTX skipped (market cap $21M < $25M)
+    → SHPH skipped (market cap $18M < $25M)
+    → DTSS skipped (market cap $8M < $25M)
+    → SEGG skipped (market cap $2M < $25M)
+    → CIIT skipped (market cap $2M < $25M)
+  Scoring 90/97...
+    → CELU skipped (market cap $20M < $25M)
+    → SCLX skipped (market cap $9M < $25M)
+    → ENLV skipped (market cap $1M < $25M)
+
+[SCAN] Scored 78 | floor 0.200 (model threshold 0.514) | 39 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+  ANTA    2026-12-08     BMO          0.459             0.03 2026-12-08    True                                                                                 
+  RENT    2026-12-10     BMO          0.410             0.05 2026-12-10    True                                                                                 
+  FWDI    2026-12-10 UNKNOWN          0.393             0.24 2026-12-11    True                                                                                 
+  NWCL    2026-12-09 UNKNOWN          0.374             0.74 2026-12-10    True  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-04 (85d apart)          
+   VRA    2026-12-10     BMO          0.368             0.15 2026-12-10    True                                                                                 
+  VNCE    2026-12-08 UNKNOWN          0.367             0.12 2026-12-09    True                                                                                 
+  AACG    2026-12-09 UNKNOWN          0.337             0.04 2026-12-10    True                                                                                 
+  NTRB    2026-12-09 UNKNOWN          0.336             0.08 2026-12-10    True                                                                                 
+  SIDU    2026-12-11 UNKNOWN          0.333             0.11 2026-12-14    True                                                                                 
+  AVXL    2026-12-08 UNKNOWN          0.322             0.07 2026-12-09    True                                                                                 
+  ELVA    2026-12-09 UNKNOWN          0.304             0.18 2026-12-10    True                                                                                 
+  GLOO    2026-12-08     AMC          0.304             0.24 2026-12-09    True                                                                                 
+  CIEN    2026-12-10     BMO          0.303            38.34 2026-12-10    True                                                                                 
+  AREC    2026-12-11 UNKNOWN          0.299             0.15 2026-12-14    True                                                                                 
+  ARQQ    2026-12-08 UNKNOWN          0.298             0.36 2026-12-09    True   ⚠ DATE MISMATCH: calendar=2026-12-08, yfinance=2026-12-17 (9d apart)          
+  ZENA    2026-12-08 UNKNOWN          0.294             0.10 2026-12-09    True                                                                                 
+  AVAV    2026-12-08     AMC          0.282             5.06 2026-12-09    True                                                                                 
+   ICG    2026-12-10 UNKNOWN          0.280             0.06 2026-12-11    True  ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-02-25 (77d apart)          
+  AAME    2026-12-11 UNKNOWN          0.280             0.03 2026-12-14    True                                                                                 
+  SAIL    2026-12-08     BMO          0.272            13.46 2026-12-08    True                                                                                 
+    EH    2026-12-09 UNKNOWN          0.268             0.18 2026-12-10    True                                                                                 
+  SPWH    2026-12-09     AMC          0.264             0.06 2026-12-10    True                                                                                 
+  DLHC    2026-12-09     AMC          0.263             0.04 2026-12-10    True                                                                                 
+  SFIX    2026-12-10     AMC          0.257             0.28 2026-12-11    True                                                                                 
+  ASYS    2026-12-09     AMC          0.256             0.20 2026-12-10    True                                                                                 
+  FEIM    2026-12-09     AMC          0.254             0.66 2026-12-10    True                                                                                 
+  CMTL    2026-12-10 UNKNOWN          0.252             0.03 2026-12-11    True                                                                                 
+  USAU    2026-12-09 UNKNOWN          0.252             0.15 2026-12-10    True                                                                                 
+  EDSA    2026-12-11 UNKNOWN          0.240             0.03 2026-12-14    True                                                                                 
+   LEE    2026-12-10     BMO          0.236             0.16 2026-12-10    True                                                                                 
+  LAKE    2026-12-10     AMC          0.230             0.10 2026-12-11    True                                                                                 
+  AVGO    2026-12-09     AMC          0.229          1480.88 2026-12-10    True                                                                                 
+  PLAB    2026-12-09     BMO          0.225             1.48 2026-12-09    True                                                                                 
+  JACK    2026-12-09     AMC          0.223             0.26 2026-12-10    True                                                                                 
+  VERU    2026-12-08     BMO          0.219             0.03 2026-12-08    True                                                                                 
+  UROY    2026-12-10 UNKNOWN          0.215             0.96 2026-12-11    True                                                                                 
+  LOVE    2026-12-10     BMO          0.214             0.18 2026-12-10    True                                                                                 
+    YQ    2026-12-08 UNKNOWN          0.213             0.03 2026-12-09    True                                                                                 
+  CAAS    2026-12-09 UNKNOWN          0.208             0.13 2026-12-10    True  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-10 (91d apart)          
+  QUIT    2026-12-10 UNKNOWN          0.195             0.66 2026-12-11   False ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-03-23 (103d apart)          
+  MITK    2026-12-10     AMC          0.193             0.83 2026-12-11   False                                                                                 
+    SJ    2026-12-09 UNKNOWN          0.174             0.04 2026-12-10   False                                                                                 
+  HUBG    2026-12-10 UNKNOWN          0.165             1.32 2026-12-11   False                                                                                 
+  WOOF    2026-12-08     AMC          0.159             0.71 2026-12-09   False                                                                                 
+  SNPS    2026-12-08     AMC          0.157            76.64 2026-12-09   False                                                                                 
+  DOYU    2026-12-10 UNKNOWN          0.157             0.10 2026-12-11   False                                                                                 
+    YB    2026-12-09 UNKNOWN          0.155             0.53 2026-12-10   False                                                                                 
+  NAVN    2026-12-08     AMC          0.155             7.61 2026-12-09   False                                                                                 
+  CULP    2026-12-09 UNKNOWN          0.151             0.04 2026-12-10   False                                                                                 
+  MAMA    2026-12-08     AMC          0.149             0.54 2026-12-09   False                                                                                 
+  DLTH    2026-12-10     BMO          0.140             0.15 2026-12-10   False                                                                                 
+  HERE    2026-12-08 UNKNOWN          0.138             0.08 2026-12-09   False                                                                                 
+   ASO    2026-12-08     BMO          0.134             3.82 2026-12-08   False                                                                                 
+  LULU    2026-12-08     AMC          0.132            11.22 2026-12-09   False                                                                                 
+  OLLI    2026-12-08     BMO          0.131             5.50 2026-12-08   False                                                                                 
+  CGNT    2026-12-09     BMO          0.128             0.58 2026-12-09   False                                                                                 
+  IMPP    2026-12-10     BMO          0.114             0.18 2026-12-10   False                                                                                 
+  DAKT    2026-12-09     AMC          0.114             0.83 2026-12-10   False                                                                                 
+  CASY    2026-12-08     AMC          0.112            26.56 2026-12-09   False                                                                                 
+   PFX    2026-12-11 UNKNOWN          0.107             0.07 2026-12-14   False                                                                                 
+   CPB    2026-12-09     BMO          0.103             7.11 2026-12-09   False                                                                                 
+  ESOA    2026-12-08 UNKNOWN          0.103             0.15 2026-12-09   False                                                                                 
+  DRVN    2026-12-08 UNKNOWN          0.101             1.83 2026-12-09   False                                                                                 
+  VIRC    2026-12-14 UNKNOWN          0.096             0.09 2026-12-15   False                                                                                 
+  PPIH    2026-12-09     BMO          0.094             0.22 2026-12-09   False                                                                                 
+  FIZZ    2026-12-10 UNKNOWN          0.093             3.70 2026-12-11   False                                                                                 
+  VRSA    2026-12-09 UNKNOWN          0.089             0.66 2026-12-10   False  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-01-07 (29d apart)          
+  ADBE    2026-12-09     AMC          0.087            83.64 2026-12-10   False                                                                                 
+  HOFT    2026-12-10     BMO          0.082             0.15 2026-12-10   False                                                                                 
+  BRZE    2026-12-08     AMC          0.080             5.30 2026-12-09   False                                                                                 
+  KEQU    2026-12-09     AMC          0.072             0.10 2026-12-10   False                                                                                 
+  JOUT    2026-12-11     BMO          0.070             0.46 2026-12-11   False                                                                                 
+  AFJK    2026-12-08 UNKNOWN          0.063             0.04 2026-12-09   False                                                                                 
+  GIII    2026-12-08     BMO          0.061             1.24 2026-12-08   False                                                                                 
+   AZO    2026-12-08     BMO          0.055            52.10 2026-12-08   False                                                                                 
+  MAYS    2026-12-10 UNKNOWN          0.052             0.08 2026-12-11   False                                                                                 
+  HNNA    2026-12-09 UNKNOWN          0.042             0.08 2026-12-10   False                                                                                 
+  COST    2026-12-10     AMC          0.034           485.99 2026-12-11   False                                                                                 
+[WEEK] 0/2 trades already made this week -> 2 slot(s) left
+  top pick: ANTA   prob 0.459  BMO 2026-12-08  (TODAY)
+  top pick: RENT   prob 0.410  BMO 2026-12-10  (reserved, buys 2026-12-09)
+[CLOSED] Market isn't open, no orders sent. Due exits go out next session.
