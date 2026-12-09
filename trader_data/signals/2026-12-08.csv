@@ -1,0 +1,58 @@
+Symbol,Earnings Date,Days Until,Positive Prob,Market Cap ($B),News Sentiment,Pre-earn Drift 10d,RSI,Signal,Date Flag,Data Flag,Timing,Entry Day,Exit Day,Threshold,Is Buy
+VRA,2026-12-10,1,0.35,0.14,,-12.9,26.0,–,,,BMO,2026-12-09,2026-12-10,0.2,True
+CIEN,2026-12-10,1,0.335,37.4,,10.2,49.7,–,,,BMO,2026-12-09,2026-12-10,0.2,True
+CBAT,2026-12-14,5,0.333,0.08,,2.2,38.2,–,,,UNKNOWN,2026-12-11,2026-12-15,0.2,True
+ELVA,2026-12-09,0,0.316,0.18,,7.7,45.4,–,,,UNKNOWN,2026-12-08,2026-12-10,0.2,True
+ASYS,2026-12-09,0,0.284,0.2,,3.6,49.9,–,,,AMC,2026-12-09,2026-12-10,0.2,True
+AAME,2026-12-11,2,0.281,0.03,,10.8,53.1,–,,,UNKNOWN,2026-12-10,2026-12-14,0.2,True
+AACG,2026-12-09,0,0.278,0.05,,53.3,48.4,–,,,UNKNOWN,2026-12-08,2026-12-10,0.2,True
+USAU,2026-12-09,0,0.277,0.15,,19.9,40.5,–,,,UNKNOWN,2026-12-08,2026-12-10,0.2,True
+EDSA,2026-12-11,2,0.275,0.03,,-5.9,57.4,–,,,UNKNOWN,2026-12-10,2026-12-14,0.2,True
+CMTL,2026-12-10,1,0.267,0.03,,-1.0,40.7,–,,,AMC,2026-12-10,2026-12-11,0.2,True
+FEIM,2026-12-09,0,0.267,0.65,,7.5,44.6,–,,,AMC,2026-12-09,2026-12-10,0.2,True
+DLHC,2026-12-09,0,0.258,0.03,,-15.0,30.6,–,,,AMC,2026-12-09,2026-12-10,0.2,True
+LEE,2026-12-10,1,0.237,0.16,,13.8,60.8,–,,,BMO,2026-12-09,2026-12-10,0.2,True
+AVGO,2026-12-09,0,0.232,1489.56,,3.6,41.1,–,,,AMC,2026-12-09,2026-12-10,0.2,True
+JACK,2026-12-09,0,0.228,0.24,,-11.7,39.6,–,,,AMC,2026-12-09,2026-12-10,0.2,True
+QUIT,2026-12-10,1,0.223,0.63,,-7.5,42.9,–,"⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-03-23 (103d apart)",,UNKNOWN,2026-12-09,2026-12-11,0.2,True
+PLAB,2026-12-09,0,0.223,1.49,,3.2,47.3,–,,,BMO,2026-12-08,2026-12-09,0.2,True
+LAKE,2026-12-10,1,0.206,0.09,,6.0,57.4,–,,,AMC,2026-12-10,2026-12-11,0.2,True
+MITK,2026-12-10,1,0.193,0.89,,19.6,66.0,–,,,AMC,2026-12-10,2026-12-11,0.2,False
+HUBG,2026-12-10,1,0.175,1.26,,-10.2,28.4,–,,,UNKNOWN,2026-12-09,2026-12-11,0.2,False
+LOT,2026-12-14,5,0.157,0.13,,?,44.3,–,"⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-04-09 (116d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-11,2026-12-15,0.2,False
+SJ,2026-12-09,0,0.156,0.05,,?,52.3,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-08,2026-12-10,0.2,False
+NWCL,2026-12-09,0,0.156,0.67,,?,17.7,–,"⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-04 (85d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-08,2026-12-10,0.2,False
+NTRB,2026-12-09,0,0.156,0.08,,?,59.7,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-08,2026-12-10,0.2,False
+RENT,2026-12-10,1,0.156,0.05,,?,28.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-09,2026-12-10,0.2,False
+SIDU,2026-12-11,2,0.156,0.1,,?,60.3,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-10,2026-12-14,0.2,False
+AREC,2026-12-11,2,0.156,0.16,,?,66.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-10,2026-12-14,0.2,False
+GDEV,2026-12-14,5,0.155,0.14,,?,45.4,–,"⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-03-31 (107d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-11,2026-12-15,0.2,False
+CURR,2026-12-14,5,0.154,0.28,,?,73.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-11,2026-12-15,0.2,False
+CAAS,2026-12-09,0,0.152,0.13,,7.2,48.1,–,"⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-10 (91d apart)",,UNKNOWN,2026-12-08,2026-12-10,0.2,False
+ICG,2026-12-10,1,0.149,0.06,,?,25.2,–,"⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-02-25 (77d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-09,2026-12-11,0.2,False
+SFIX,2026-12-10,1,0.147,0.29,,?,22.6,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-10,2026-12-11,0.2,False
+EH,2026-12-09,0,0.146,0.19,,?,19.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-08,2026-12-10,0.2,False
+CULP,2026-12-09,0,0.145,0.04,,-1.6,41.2,–,,,AMC,2026-12-09,2026-12-10,0.2,False
+UROY,2026-12-10,1,0.14,0.96,,?,45.7,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-09,2026-12-11,0.2,False
+SPWH,2026-12-09,0,0.135,0.06,,?,81.4,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-09,2026-12-10,0.2,False
+LOVE,2026-12-10,1,0.13,0.17,,?,29.2,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-09,2026-12-10,0.2,False
+HUCK,2026-12-10,1,0.118,0.15,,?,49.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-09,2026-12-11,0.2,False
+CGNT,2026-12-09,0,0.11,0.6,,?,49.6,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-08,2026-12-09,0.2,False
+IMPP,2026-12-10,1,0.11,0.18,,?,38.6,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-09,2026-12-10,0.2,False
+DOYU,2026-12-10,1,0.11,0.1,,?,32.4,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-09,2026-12-11,0.2,False
+DAKT,2026-12-09,0,0.108,0.82,,-2.9,37.6,–,,,AMC,2026-12-09,2026-12-10,0.2,False
+YB,2026-12-09,0,0.104,0.52,,?,55.3,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-08,2026-12-10,0.2,False
+PPIH,2026-12-09,0,0.101,0.22,,1.2,46.4,–,,,BMO,2026-12-08,2026-12-09,0.2,False
+DLTH,2026-12-10,1,0.096,0.15,,?,52.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-09,2026-12-10,0.2,False
+FIZZ,2026-12-10,1,0.093,3.7,,5.6,73.0,–,,,UNKNOWN,2026-12-09,2026-12-11,0.2,False
+PFX,2026-12-11,2,0.093,0.08,,?,42.4,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-10,2026-12-14,0.2,False
+TOUR,2026-12-11,2,0.092,0.04,,?,30.3,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-10,2026-12-14,0.2,False
+VRSA,2026-12-09,0,0.089,0.65,,-1.9,21.8,–,"⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-01-07 (29d apart)",,UNKNOWN,2026-12-08,2026-12-10,0.2,False
+ADBE,2026-12-09,0,0.087,85.85,,-5.0,37.9,–,,,AMC,2026-12-09,2026-12-10,0.2,False
+CPB,2026-12-09,0,0.084,6.82,,-3.4,44.3,–,,,BMO,2026-12-08,2026-12-09,0.2,False
+HOFT,2026-12-10,1,0.079,0.15,,-2.5,44.9,–,,,BMO,2026-12-09,2026-12-10,0.2,False
+KEQU,2026-12-09,0,0.074,0.1,,1.7,49.9,–,,,AMC,2026-12-09,2026-12-10,0.2,False
+JOUT,2026-12-11,2,0.069,0.46,,-7.9,40.7,–,,,BMO,2026-12-10,2026-12-11,0.2,False
+MAYS,2026-12-10,1,0.051,0.08,,-2.4,31.3,–,,,UNKNOWN,2026-12-09,2026-12-11,0.2,False
+HNNA,2026-12-09,0,0.04,0.08,,-2.2,41.4,–,,,UNKNOWN,2026-12-08,2026-12-10,0.2,False
+COST,2026-12-10,1,0.033,481.18,,-0.5,52.3,–,,,AMC,2026-12-10,2026-12-11,0.2,False

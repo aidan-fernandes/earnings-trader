@@ -1,0 +1,142 @@
+
+======================================================================
+ RUN  2026-12-09 01:49:20 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $96,036.03  cash $90,000.00
+[DATE] 2026-12-08 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4280 NASDAQ symbols
+[DATA] Total universe: 4624 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 85 upcoming earnings events
+[SCAN] 85 events in the next 6d -> 75 enter between 2026-12-08 and 2026-12-11 (21 today)
+
+[SCORING] Scoring 75 upcoming earnings events...
+    → VRSA: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-01-07 (29d apart)
+    → NWCL: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-04 (85d apart)
+    → NWCL: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → CGNT: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  Scoring 10/75...
+    → YB: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → EH: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → CAAS: ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-10 (91d apart)
+  Scoring 20/75...
+    → NTRB: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → SPWH: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → SJ: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → BRLS skipped (market cap $17M < $25M)
+    → OPHI skipped (market cap $13M < $25M)
+    → ALAR skipped (market cap $5M < $25M)
+    → REBN skipped (market cap $6M < $25M)
+  Scoring 30/75...
+    → EOCN skipped (market cap $2M < $25M)
+    → BRTX skipped (market cap $1M < $25M)
+    → UROY: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → QUIT: ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-03-23 (103d apart)
+    → SFIX: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  Scoring 40/75...
+    → IMPP: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → LOVE: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → HUCK: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → DLTH: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → ICG: ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-02-25 (77d apart)
+    → ICG: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → DOYU: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  Scoring 50/75...
+    → RENT: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → BCTX skipped (market cap $19M < $25M)
+    → LIVE skipped (market cap $21M < $25M)
+    → BZAI skipped (market cap $18M < $25M)
+    → SHPH skipped (market cap $18M < $25M)
+    → DTSS skipped (market cap $9M < $25M)
+    → SEGG skipped (market cap $2M < $25M)
+    → CIIT skipped (market cap $2M < $25M)
+  Scoring 60/75...
+    → AREC: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → SIDU: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → PFX: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → TOUR: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → CELU skipped (market cap $19M < $25M)
+    → SCLX skipped (market cap $9M < $25M)
+    → ENLV skipped (market cap $2M < $25M)
+  Scoring 70/75...
+    → CURR: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → GDEV: ⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-03-31 (107d apart)
+    → GDEV: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → LOT: ⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-04-09 (116d apart)
+    → LOT: ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    → GDC skipped (market cap $3M < $25M)
+    → IPST skipped (market cap $1M < $25M)
+
+[SCAN] Scored 57 | floor 0.200 (model threshold 0.514) | 18 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag                                                         Data Flag
+   VRA    2026-12-10     BMO          0.350             0.14 2026-12-10    True                                                                                                                                         
+  CIEN    2026-12-10     BMO          0.335            37.40 2026-12-10    True                                                                                                                                         
+  CBAT    2026-12-14 UNKNOWN          0.333             0.08 2026-12-15    True                                                                                                                                         
+  ELVA    2026-12-09 UNKNOWN          0.316             0.18 2026-12-10    True                                                                                                                                         
+  ASYS    2026-12-09     AMC          0.284             0.20 2026-12-10    True                                                                                                                                         
+  AAME    2026-12-11 UNKNOWN          0.281             0.03 2026-12-14    True                                                                                                                                         
+  AACG    2026-12-09 UNKNOWN          0.278             0.05 2026-12-10    True                                                                                                                                         
+  USAU    2026-12-09 UNKNOWN          0.277             0.15 2026-12-10    True                                                                                                                                         
+  EDSA    2026-12-11 UNKNOWN          0.275             0.03 2026-12-14    True                                                                                                                                         
+  CMTL    2026-12-10     AMC          0.267             0.03 2026-12-11    True                                                                                                                                         
+  FEIM    2026-12-09     AMC          0.267             0.65 2026-12-10    True                                                                                                                                         
+  DLHC    2026-12-09     AMC          0.258             0.03 2026-12-10    True                                                                                                                                         
+   LEE    2026-12-10     BMO          0.237             0.16 2026-12-10    True                                                                                                                                         
+  AVGO    2026-12-09     AMC          0.232          1489.56 2026-12-10    True                                                                                                                                         
+  JACK    2026-12-09     AMC          0.228             0.24 2026-12-10    True                                                                                                                                         
+  QUIT    2026-12-10 UNKNOWN          0.223             0.63 2026-12-11    True ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-03-23 (103d apart)                                                                  
+  PLAB    2026-12-09     BMO          0.223             1.49 2026-12-09    True                                                                                                                                         
+  LAKE    2026-12-10     AMC          0.206             0.09 2026-12-11    True                                                                                                                                         
+  MITK    2026-12-10     AMC          0.193             0.89 2026-12-11   False                                                                                                                                         
+  HUBG    2026-12-10 UNKNOWN          0.175             1.26 2026-12-11   False                                                                                                                                         
+   LOT    2026-12-14 UNKNOWN          0.157             0.13 2026-12-15   False ⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-04-09 (116d apart) ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    SJ    2026-12-09 UNKNOWN          0.156             0.05 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  NWCL    2026-12-09 UNKNOWN          0.156             0.67 2026-12-10   False  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-04 (85d apart) ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  NTRB    2026-12-09 UNKNOWN          0.156             0.08 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  RENT    2026-12-10     BMO          0.156             0.05 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  SIDU    2026-12-11 UNKNOWN          0.156             0.10 2026-12-14   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  AREC    2026-12-11 UNKNOWN          0.156             0.16 2026-12-14   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  GDEV    2026-12-14 UNKNOWN          0.155             0.14 2026-12-15   False ⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-03-31 (107d apart) ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  CURR    2026-12-14 UNKNOWN          0.154             0.28 2026-12-15   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  CAAS    2026-12-09 UNKNOWN          0.152             0.13 2026-12-10   False  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-03-10 (91d apart)                                                                  
+   ICG    2026-12-10 UNKNOWN          0.149             0.06 2026-12-11   False  ⚠ DATE MISMATCH: calendar=2026-12-10, yfinance=2027-02-25 (77d apart) ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  SFIX    2026-12-10     AMC          0.147             0.29 2026-12-11   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+    EH    2026-12-09 UNKNOWN          0.146             0.19 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  CULP    2026-12-09     AMC          0.145             0.04 2026-12-10   False                                                                                                                                         
+  UROY    2026-12-10 UNKNOWN          0.140             0.96 2026-12-11   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  SPWH    2026-12-09     AMC          0.135             0.06 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  LOVE    2026-12-10     BMO          0.130             0.17 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  HUCK    2026-12-10 UNKNOWN          0.118             0.15 2026-12-11   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  CGNT    2026-12-09     BMO          0.110             0.60 2026-12-09   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  IMPP    2026-12-10     BMO          0.110             0.18 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  DOYU    2026-12-10 UNKNOWN          0.110             0.10 2026-12-11   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  DAKT    2026-12-09     AMC          0.108             0.82 2026-12-10   False                                                                                                                                         
+    YB    2026-12-09 UNKNOWN          0.104             0.52 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  PPIH    2026-12-09     BMO          0.101             0.22 2026-12-09   False                                                                                                                                         
+  DLTH    2026-12-10     BMO          0.096             0.15 2026-12-10   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  FIZZ    2026-12-10 UNKNOWN          0.093             3.70 2026-12-11   False                                                                                                                                         
+   PFX    2026-12-11 UNKNOWN          0.093             0.08 2026-12-14   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  TOUR    2026-12-11 UNKNOWN          0.092             0.04 2026-12-14   False                                                                        ⚠ LIMITED DATA: 76% of features missing (score may be unreliable)
+  VRSA    2026-12-09 UNKNOWN          0.089             0.65 2026-12-10   False  ⚠ DATE MISMATCH: calendar=2026-12-09, yfinance=2027-01-07 (29d apart)                                                                  
+  ADBE    2026-12-09     AMC          0.087            85.85 2026-12-10   False                                                                                                                                         
+   CPB    2026-12-09     BMO          0.084             6.82 2026-12-09   False                                                                                                                                         
+  HOFT    2026-12-10     BMO          0.079             0.15 2026-12-10   False                                                                                                                                         
+  KEQU    2026-12-09     AMC          0.074             0.10 2026-12-10   False                                                                                                                                         
+  JOUT    2026-12-11     BMO          0.069             0.46 2026-12-11   False                                                                                                                                         
+  MAYS    2026-12-10 UNKNOWN          0.051             0.08 2026-12-11   False                                                                                                                                         
+  HNNA    2026-12-09 UNKNOWN          0.040             0.08 2026-12-10   False                                                                                                                                         
+  COST    2026-12-10     AMC          0.033           481.18 2026-12-11   False                                                                                                                                         
+[WEEK] 0/2 trades already made this week -> 2 slot(s) left
+  top pick: VRA    prob 0.350  BMO 2026-12-10  (reserved, buys 2026-12-09)
+  top pick: CIEN   prob 0.335  BMO 2026-12-10  (reserved, buys 2026-12-09)
+[CLOSED] Market isn't open, no orders sent. Due exits go out next session.
