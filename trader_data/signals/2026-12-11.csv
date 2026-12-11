@@ -1,0 +1,5 @@
+Symbol,Earnings Date,Days Until,Positive Prob,Market Cap ($B),News Sentiment,Pre-earn Drift 10d,RSI,Signal,Date Flag,Data Flag,Timing,Entry Day,Exit Day,Threshold,Is Buy
+LOT,2026-12-14,3,0.335,0.12,,-29.4,47.7,–,"⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-04-09 (116d apart)",,UNKNOWN,2026-12-11,2026-12-15,0.2,True
+GDEV,2026-12-14,3,0.292,0.13,,-2.0,43.6,–,"⚠ DATE MISMATCH: calendar=2026-12-14, yfinance=2027-03-31 (107d apart)",,UNKNOWN,2026-12-11,2026-12-15,0.2,True
+CURR,2026-12-14,3,0.251,0.08,,-66.4,34.5,–,,,UNKNOWN,2026-12-11,2026-12-15,0.2,True
+CBAT,2026-12-14,3,0.229,0.09,,7.9,45.7,–,,,UNKNOWN,2026-12-11,2026-12-15,0.2,True
