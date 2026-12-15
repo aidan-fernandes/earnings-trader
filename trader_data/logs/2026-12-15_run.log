@@ -1,0 +1,136 @@
+
+======================================================================
+ RUN  2026-12-15 12:36:08 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $97,477.47  cash $90,000.00
+[DATE] 2026-12-15 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[DATA] Added 4272 NASDAQ symbols
+[DATA] Total universe: 4616 symbols
+
+[CALENDAR] Fetching earnings for next 6 days...
+[CALENDAR] Found 74 upcoming earnings events
+[SCAN] 74 events in the next 6d -> 63 enter between 2026-12-15 and 2026-12-18 (12 today)
+
+[SCORING] Scoring 63 upcoming earnings events...
+    → NWCL: ⚠ DATE MISMATCH: calendar=2026-12-16, yfinance=2027-03-04 (78d apart)
+    → CAAS: ⚠ DATE MISMATCH: calendar=2026-12-16, yfinance=2027-03-10 (84d apart)
+  Scoring 10/63...
+    → BRLS skipped (market cap $17M < $25M)
+    → OPHI skipped (market cap $15M < $25M)
+    → ALAR skipped (market cap $6M < $25M)
+    → BRTX skipped (market cap $1M < $25M)
+  Scoring 20/63...
+    → QUIT: ⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-03-23 (96d apart)
+  Scoring 30/63...
+    → ICG: ⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-02-25 (70d apart)
+    → BCTX skipped (market cap $24M < $25M)
+    → SHPH skipped (market cap $17M < $25M)
+    → DTSS skipped (market cap $18M < $25M)
+    → BZAI skipped (market cap $12M < $25M)
+    → BLIN skipped (market cap $8M < $25M)
+  Scoring 40/63...
+    → SEGG skipped (market cap $2M < $25M)
+    → PMCB skipped (market cap $2M < $25M)
+  Scoring 50/63...
+    → CELU skipped (market cap $17M < $25M)
+    → SCLX skipped (market cap $7M < $25M)
+    → SGRX skipped (market cap $1M < $25M)
+    → ENLV skipped (market cap $1M < $25M)
+    → LOT: ⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-04-09 (109d apart)
+    → GDEV: ⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-03-31 (100d apart)
+    → HSCS skipped (market cap $8M < $25M)
+  Scoring 60/63...
+    → INHD skipped (market cap $5M < $25M)
+    → NCPL skipped (market cap $4M < $25M)
+    → GDC skipped (market cap $2M < $25M)
+    → IPST skipped (market cap $1M < $25M)
+
+[SCAN] Scored 43 | floor 0.200 (model threshold 0.514) | 22 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy                                                              Date Flag Data Flag
+  FWDI    2026-12-17     AMC          0.411             0.21 2026-12-18    True                                                                                 
+   OCC    2026-12-17 UNKNOWN          0.336             0.07 2026-12-18    True                                                                                 
+  AACG    2026-12-16 UNKNOWN          0.327             0.04 2026-12-17    True                                                                                 
+  FCEL    2026-12-17     BMO          0.325             0.60 2026-12-17    True                                                                                 
+  OTLK    2026-12-18 UNKNOWN          0.322             0.09 2026-12-21    True                                                                                 
+  CBAT    2026-12-21 UNKNOWN          0.311             0.08 2026-12-22    True                                                                                 
+  AAME    2026-12-18 UNKNOWN          0.308             0.03 2026-12-21    True                                                                                 
+  GDEV    2026-12-21 UNKNOWN          0.306             0.12 2026-12-22    True ⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-03-31 (100d apart)          
+  CURR    2026-12-21 UNKNOWN          0.305             0.07 2026-12-22    True                                                                                 
+  AREC    2026-12-18 UNKNOWN          0.304             0.11 2026-12-21    True                                                                                 
+  NWCL    2026-12-16 UNKNOWN          0.296             0.64 2026-12-17    True  ⚠ DATE MISMATCH: calendar=2026-12-16, yfinance=2027-03-04 (78d apart)          
+   LOT    2026-12-21 UNKNOWN          0.293             0.15 2026-12-22    True ⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-04-09 (109d apart)          
+   ICG    2026-12-17 UNKNOWN          0.283             0.07 2026-12-18    True  ⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-02-25 (70d apart)          
+  EDSA    2026-12-18 UNKNOWN          0.278             0.03 2026-12-21    True                                                                                 
+  ARQQ    2026-12-17     BMO          0.258             0.27 2026-12-17    True                                                                                 
+  SIDU    2026-12-18 UNKNOWN          0.257             0.09 2026-12-21    True                                                                                 
+    MU    2026-12-17     AMC          0.252           839.45 2026-12-18    True                                                                                 
+  UXIN    2026-12-17 UNKNOWN          0.234             0.17 2026-12-18    True                                                                                 
+  QUIT    2026-12-17 UNKNOWN          0.219             0.57 2026-12-18    True  ⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-03-23 (96d apart)          
+  GNSS    2026-12-15     AMC          0.211             0.06 2026-12-16    True                                                                                 
+   LFS    2026-12-17 UNKNOWN          0.203             0.04 2026-12-18    True                                                                                 
+  OPXS    2026-12-16 UNKNOWN          0.201             0.05 2026-12-17    True                                                                                 
+  HUBG    2026-12-17 UNKNOWN          0.192             1.24 2026-12-18   False                                                                                 
+    YB    2026-12-17     BMO          0.174             0.58 2026-12-17   False                                                                                 
+   ACN    2026-12-17     BMO          0.154           138.20 2026-12-17   False                                                                                 
+    SJ    2026-12-16 UNKNOWN          0.149             0.04 2026-12-17   False                                                                                 
+   JBL    2026-12-16     BMO          0.147            23.96 2026-12-16   False                                                                                 
+    IA    2026-12-17     BMO          0.138             0.37 2026-12-17   False                                                                                 
+  MLKN    2026-12-16     AMC          0.137             1.16 2026-12-17   False                                                                                 
+   LEN    2026-12-16     AMC          0.137            17.34 2026-12-17   False                                                                                 
+  HUCK    2026-12-17 UNKNOWN          0.135             0.15 2026-12-18   False                                                                                 
+   CCL    2026-12-18     BMO          0.108            38.21 2026-12-18   False                                                                                 
+  VALU    2026-12-21 UNKNOWN          0.104             0.35 2026-12-22   False                                                                                 
+  TOUR    2026-12-18 UNKNOWN          0.102             0.04 2026-12-21   False                                                                                 
+   FDS    2026-12-17     BMO          0.094            10.58 2026-12-17   False                                                                                 
+  CAAS    2026-12-16 UNKNOWN          0.087             0.13 2026-12-17   False  ⚠ DATE MISMATCH: calendar=2026-12-16, yfinance=2027-03-10 (84d apart)          
+   NKE    2026-12-17     AMC          0.083            51.27 2026-12-18   False                                                                                 
+  SCHL    2026-12-17     AMC          0.076             0.67 2026-12-18   False                                                                                 
+   GIS    2026-12-17     BMO          0.066            16.80 2026-12-17   False                                                                                 
+   AVO    2026-12-17     AMC          0.056             0.96 2026-12-18   False                                                                                 
+  NDSN    2026-12-15     AMC          0.051            18.08 2026-12-16   False                                                                                 
+   DRI    2026-12-18     BMO          0.038            26.31 2026-12-18   False                                                                                 
+  CTAS    2026-12-17     BMO          0.037            87.58 2026-12-17   False                                                                                 
+[WEEK] 0/2 trades already made this week -> 2 slot(s) left
+  top pick: FWDI   prob 0.411  AMC 2026-12-17  (reserved, buys 2026-12-17)
+  top pick: OCC    prob 0.336  UNKNOWN 2026-12-17  (reserved, buys 2026-12-16)
+[WAIT] Market opens in 113 min
+[WAIT] Market opens in 98 min
+[WAIT] Market opens in 83 min
+[WAIT] Market opens in 68 min
+[WAIT] Market opens in 53 min
+[WAIT] Market opens in 38 min
+[WAIT] Market opens in 23 min
+[WAIT] Market opens in 8 min
+[WAIT] 390 min to the close, trading at 15:40 ET
+[WAIT] 380 min to the close, trading at 15:40 ET
+[WAIT] 370 min to the close, trading at 15:40 ET
+[WAIT] 360 min to the close, trading at 15:40 ET
+[WAIT] 350 min to the close, trading at 15:40 ET
+[WAIT] 340 min to the close, trading at 15:40 ET
+[WAIT] 330 min to the close, trading at 15:40 ET
+[WAIT] 320 min to the close, trading at 15:40 ET
+[WAIT] 310 min to the close, trading at 15:40 ET
+[WAIT] 300 min to the close, trading at 15:40 ET
+[WAIT] 290 min to the close, trading at 15:40 ET
+[WAIT] 280 min to the close, trading at 15:40 ET
+[WAIT] 270 min to the close, trading at 15:40 ET
+[WAIT] 260 min to the close, trading at 15:40 ET
+[WAIT] 250 min to the close, trading at 15:40 ET
+[WAIT] 240 min to the close, trading at 15:40 ET
+[WAIT] 230 min to the close, trading at 15:40 ET
+[WAIT] 220 min to the close, trading at 15:40 ET
+[WAIT] 210 min to the close, trading at 15:40 ET
+[WAIT] 200 min to the close, trading at 15:40 ET
+[WAIT] 190 min to the close, trading at 15:40 ET
+[WAIT] 180 min to the close, trading at 15:40 ET
+[WAIT] 170 min to the close, trading at 15:40 ET
+[WAIT] 160 min to the close, trading at 15:40 ET
