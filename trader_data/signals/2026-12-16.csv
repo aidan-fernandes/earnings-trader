@@ -1,0 +1,37 @@
+Symbol,Earnings Date,Days Until,Positive Prob,Market Cap ($B),News Sentiment,Pre-earn Drift 10d,RSI,Signal,Date Flag,Data Flag,Timing,Entry Day,Exit Day,Threshold,Is Buy
+ARQQ,2026-12-17,1,0.16,0.27,,?,59.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+BZAI,2026-12-17,1,0.158,0.03,,?,33.8,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+FCEL,2026-12-17,1,0.157,0.6,,?,52.4,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+OCC,2026-12-17,1,0.157,0.06,,?,47.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+CURR,2026-12-21,5,0.157,0.07,,?,33.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-18,2026-12-22,0.2,False
+AREC,2026-12-18,2,0.157,0.13,,?,49.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+LOT,2026-12-21,5,0.157,0.13,,?,58.7,–,"⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-04-09 (109d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-18,2026-12-22,0.2,False
+MU,2026-12-17,1,0.156,843.55,,?,61.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-17,2026-12-18,0.2,False
+SIDU,2026-12-18,2,0.156,0.09,,?,58.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+OTLK,2026-12-18,2,0.156,0.09,,?,38.2,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+EDSA,2026-12-18,2,0.156,0.03,,?,41.6,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+FWDI,2026-12-17,1,0.156,0.2,,?,30.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-17,2026-12-18,0.2,False
+GDEV,2026-12-21,5,0.156,0.12,,?,42.0,–,"⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-03-31 (100d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-18,2026-12-22,0.2,False
+CBAT,2026-12-21,5,0.156,0.08,,?,44.4,–,"⚠ DATE MISMATCH: calendar=2026-12-21, yfinance=2027-03-31 (100d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-18,2026-12-22,0.2,False
+ICG,2026-12-17,1,0.155,0.07,,?,34.9,–,"⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-02-25 (70d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+AAME,2026-12-18,2,0.155,0.03,,?,58.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+UXIN,2026-12-17,1,0.155,0.18,,?,67.6,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+QUIT,2026-12-17,1,0.138,0.56,,?,31.6,–,"⚠ DATE MISMATCH: calendar=2026-12-17, yfinance=2027-03-23 (96d apart)",⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+ACN,2026-12-17,1,0.129,134.56,,?,51.0,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+LFS,2026-12-17,1,0.126,0.03,,?,16.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+HUBG,2026-12-17,1,0.125,1.18,,?,36.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+IA,2026-12-17,1,0.125,0.36,,?,73.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+LEN,2026-12-16,0,0.123,17.0,,?,23.8,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-16,2026-12-17,0.2,False
+HUCK,2026-12-17,1,0.121,0.14,,?,63.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-16,2026-12-18,0.2,False
+CCL,2026-12-18,2,0.12,38.07,,?,50.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-17,2026-12-18,0.2,False
+YB,2026-12-17,1,0.116,0.57,,?,68.7,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+MLKN,2026-12-16,0,0.115,1.14,,?,25.8,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-16,2026-12-17,0.2,False
+FDS,2026-12-17,1,0.11,10.27,,?,37.8,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+VALU,2026-12-21,5,0.11,0.35,,?,47.4,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-18,2026-12-22,0.2,False
+NKE,2026-12-17,1,0.095,50.2,,?,45.0,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-17,2026-12-18,0.2,False
+GIS,2026-12-17,1,0.094,16.4,,?,15.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
+SCHL,2026-12-17,1,0.093,0.65,,?,41.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-17,2026-12-18,0.2,False
+TOUR,2026-12-18,2,0.091,0.04,,?,63.0,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),UNKNOWN,2026-12-17,2026-12-21,0.2,False
+AVO,2026-12-17,1,0.089,0.97,,?,56.5,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),AMC,2026-12-17,2026-12-18,0.2,False
+DRI,2026-12-18,2,0.085,25.7,,?,33.1,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-17,2026-12-18,0.2,False
+CTAS,2026-12-17,1,0.083,85.98,,?,41.9,–,,⚠ LIMITED DATA: 76% of features missing (score may be unreliable),BMO,2026-12-16,2026-12-17,0.2,False
