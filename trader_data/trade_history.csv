@@ -1,0 +1,2 @@
+symbol,earnings_date,timing,prob,entry_day,exit_day,qty,entry_price,exit_price,pnl_usd,return_pct,spy_return_pct,alpha_pct,hit,note
+CSIQ,2026-12-03,BMO,0.341,2026-12-02,2026-12-17,1801.8,5.55,4.33,-2198.2,-21.98,-2.95,-19.03,False,

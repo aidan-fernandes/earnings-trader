@@ -8,7 +8,7 @@
     "threshold": 0.2,
     "exit_day": "2026-12-03",
     "data_flag": "",
-    "status": "open",
+    "status": "closed",
     "entry_day": "2026-12-02",
     "entry_order_id": "6af962aa-9d79-4233-a39d-66c46248fd6f",
     "client_order_id": "earn-CSIQ-2026-12-03",
@@ -16,6 +16,15 @@
     "entry_spy": 740.025,
     "submitted_at": "2026-12-02 20:40:00.257372",
     "qty": "1801.8",
-    "entry_price": 5.55
+    "entry_price": 5.55,
+    "exit_order_id": "a24e1798-b717-4649-993c-1c53abb82a70",
+    "exit_spy": 718.17,
+    "exit_price": 4.33,
+    "exit_day_actual": "2026-12-17",
+    "pnl": -2198.2,
+    "return_pct": -21.98,
+    "spy_return_pct": -2.95,
+    "alpha_pct": -19.03,
+    "hit": false
   }
 ]

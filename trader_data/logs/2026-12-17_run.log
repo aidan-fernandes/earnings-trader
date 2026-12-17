@@ -1,0 +1,42 @@
+
+======================================================================
+ RUN  2026-12-17 20:31:11 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $97,810.80  cash $90,000.00
+[DATE] 2026-12-17 (ET)  market OPEN
+  [SELL] OVERDUE CSIQ   qty 1801.8 (market, earnings 2026-12-03 BMO)
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[WARN] NASDAQ fetch failed: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)
+[DATA] Total universe: 503 symbols
+[WARN] Only 503 symbols loaded. The NASDAQ list was probably blocked, so coverage is reduced.
+
+[CALENDAR] Fetching earnings for next 6 days...
+[WARN] Nasdaq calendar returned nothing — trying yfinance fallback...
+[CALENDAR] Found 2 upcoming earnings events
+[WARN] Calendar came from the yfinance fallback (Nasdaq calendar blocked?). Coverage is limited and report timing is unknown.
+[SCAN] 2 events in the next 6d -> 2 enter between 2026-12-17 and 2026-12-18 (2 today)
+
+[SCORING] Scoring 2 upcoming earnings events...
+
+[SCAN] Scored 2 | floor 0.200 (model threshold 0.514) | 0 above the floor
+Symbol Earnings Date  Timing  Positive Prob  Market Cap ($B)   Exit Day  Is Buy Date Flag Data Flag
+   CCL    2026-12-18 UNKNOWN          0.132            39.14 2026-12-21   False                    
+   DRI    2026-12-18 UNKNOWN          0.041            26.15 2026-12-21   False                    
+[WEEK] 0/2 trades already made this week -> 2 slot(s) left
+  nothing above the floor this week (yet)
+[WAIT] 27 min to the close, trading at 15:40 ET
+
+[EXITS]
+  [CLOSED] CSIQ   -21.98% (vs SPY -19.03%)  P&L $-2,198.20
+[ENTRIES]
+  none today
+
+[SUMMARY] sells 1 | buys 0 | bot positions 0 | equity $97,801.79
