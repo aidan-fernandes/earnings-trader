@@ -1,0 +1,23 @@
+
+======================================================================
+ RUN  2026-12-22 21:24:31 local
+======================================================================
+[ACCOUNT] paper #IY6H  status ACTIVE  equity $97,801.61  cash $97,801.61
+[DATE] 2026-12-22 (ET)  market closed
+[MODEL] script: /home/runner/work/earnings-trader/earnings-trader/earnings_live.py
+[MODEL] model:  /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+[LOAD] Model loaded from /home/runner/work/earnings-trader/earnings-trader/earnings_model.pkl
+  Trained at:    unknown
+  Features:      17
+  CV AUC:        0.7456903130703763
+  Test AUC:      0.709653674747551
+  Threshold:     0.5136716294327264
+[DATA] Loaded 503 S&P 500 symbols
+[WARN] NASDAQ fetch failed: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=15)
+[DATA] Total universe: 503 symbols
+[WARN] Only 503 symbols loaded. The NASDAQ list was probably blocked, so coverage is reduced.
+
+[CALENDAR] Fetching earnings for next 6 days...
+[WARN] Nasdaq calendar returned nothing — trying yfinance fallback...
+[SCAN] No upcoming earnings in the window.
+[CLOSED] Market isn't open, no orders sent. Due exits go out next session.
