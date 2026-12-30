@@ -1,0 +1,54 @@
+name: Weekly paper trader
+
+on:
+  schedule:
+    # Weekdays 7:37 AM PT (winter) / 8:37 AM PT (summer). Trades ~20 min before
+    # the close on the week's first session; exits right away on idle days.
+    - cron: "37 15 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = check setup | dry-run = show picks | status = results | run-now = trade immediately | run = normal"
+        type: choice
+        options: [test, dry-run, status, run-now, run]
+        default: test
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-trader
+  cancel-in-progress: false
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      MODE: ${{ inputs.mode || 'run' }}
+      WEEKLY_APCA_API_KEY_ID: ${{ secrets.WEEKLY_APCA_API_KEY_ID }}
+      WEEKLY_APCA_API_SECRET_KEY: ${{ secrets.WEEKLY_APCA_API_SECRET_KEY }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements-weekly.txt
+      - name: Run weekly trader
+        run: python weekly_trader.py "$MODE"
+      - name: Save ledger to the repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A weekly_data || exit 0
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "weekly trader: $MODE $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
